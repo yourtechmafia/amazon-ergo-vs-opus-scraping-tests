@@ -15,7 +15,7 @@ Run on December 16, 2026. Both models were called through OpenRouter, pinned to 
 | Median cost of a successful run | $0.0112 | $0.0287 |
 | Output tokens (reasoning) | 24,193 (8,919) | 22,579 (44) |
 
-- **Failures:** the only failure per model was T5 run 1: both returned identical lists with a YouTube result that wasn't in the reference search captured 7 minutes earlier.
+- **Failures:** the only failure per model was T5 run 1. Both returned identical lists with a YouTube result that wasn't in the reference search captured shortly before the runs, most likely live-search drift.
 - **Extra runs:**
   - Opus `medium` on T4: 3 of 3, same cost range as `low`.
   - Ergo effort `low`, `medium` and `max` on T4: 6 of 6, with no effort pattern.
