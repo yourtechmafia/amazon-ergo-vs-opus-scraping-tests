@@ -7,7 +7,7 @@ import requests
 MODELS = {  # both served by Amazon Bedrock through OpenRouter
     "ergo": {"model": "amazon/ergo-1.0", "provider": {"order": ["amazon-bedrock/global"], "allow_fallbacks": False}},
     "opus": {"model": "anthropic/claude-opus-5.5", "provider": {"order": ["amazon-bedrock"], "allow_fallbacks": False},
-             "reasoning": {"effort": "low"}},
+             "reasoning": {"effort": "low"}, "cache_control": {"type": "ephemeral"}},
 }
 TOOLS = [{"type": "function", "function": {
     "name": "get_page_text",
