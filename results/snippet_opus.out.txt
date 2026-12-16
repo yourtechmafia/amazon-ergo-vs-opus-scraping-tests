@@ -1,7 +1,7 @@
 turn 1: $0.0028, Amazon Bedrock
   get_page_text https://books.toscrape.com/ -> 200, 1 credits
-turn 2: $0.0247, Amazon Bedrock
-These are the first 3 books on the homepage:
+turn 2: $0.0306, Amazon Bedrock
+Here are the first 3 books from the homepage of books.toscrape.com:
 
 ```json
 [
@@ -20,4 +20,4 @@ These are the first 3 books on the homepage:
 ]
 ```
 
-The page cuts off long titles, so these come from each book's full title on its link. The site says it's a practice site for web scraping and that its prices are random.
+The page cuts some long titles short, like "A Light in the ...". I used the full titles from the link titles instead. The site says its prices were assigned at random for scraping practice, so they don't mean anything.

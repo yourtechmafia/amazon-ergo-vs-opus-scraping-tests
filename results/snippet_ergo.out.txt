@@ -1,4 +1,4 @@
-turn 1: $0.0005, Amazon Bedrock
+turn 1: $0.0004, Amazon Bedrock
   get_page_text https://books.toscrape.com/ -> 200, 1 credits
 turn 2: $0.0060, Amazon Bedrock
 [
