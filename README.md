@@ -21,6 +21,8 @@ Run on December 16, 2026. Both models were called through OpenRouter, pinned to 
   - Ergo effort `low`, `medium` and `max` on T4: 6 of 6, with no effort pattern.
   - T3 with a plain HTTP fetch (no ScrapingBee, no rendering): 2 of 2 per model, because the quotes sit in an embedded script array.
 
+Run ids in the article, such as `core/opus/T6/3`, are `label/model/task/run` from the `results.csv` columns.
+
 Full per-task numbers: `results/summary.txt`. One row per run: `results/results.csv`. Every model and tool call: `results/logs/*.jsonl`.
 
 ## Layout
