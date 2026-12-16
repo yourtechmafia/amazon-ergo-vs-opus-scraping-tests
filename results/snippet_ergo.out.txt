@@ -1,0 +1,17 @@
+turn 1: $0.0005, Amazon Bedrock
+  get_page_text https://books.toscrape.com/ -> 200, 1 credits
+turn 2: $0.0060, Amazon Bedrock
+[
+  {
+    "title": "A Light in the Attic",
+    "price": "£51.77"
+  },
+  {
+    "title": "Tipping the Velvet",
+    "price": "£53.74"
+  },
+  {
+    "title": "Soumission",
+    "price": "£50.10"
+  }
+]

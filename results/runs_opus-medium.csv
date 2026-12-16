@@ -1,0 +1,4 @@
+model,model_key,effort,task,run,toolset,success,failure_class,share_correct,tool_calls,tool_errors,turns,final_finish_reason,final_native_finish_reason,providers,wall_seconds,credits,prompt_tokens,completion_tokens,reasoning_tokens,cached_tokens,cache_write_tokens,llm_cost_usd,answer_chars,finished_at,label
+anthropic/claude-opus-5.5,opus,medium,T4,1,scrapingbee,True,,1.0,5,0,2,stop,end_turn,Amazon Bedrock,29.0,5,4166,1578,0,1357,2803,0.04587,1532,2026-12-16T17:39:09.085+00:00,opus-medium
+anthropic/claude-opus-5.5,opus,medium,T4,2,scrapingbee,True,,1.0,5,0,2,stop,end_turn,Amazon Bedrock,46.3,5,4202,1662,0,2714,1482,0.041217,1548,2026-12-16T17:39:55.350+00:00,opus-medium
+anthropic/claude-opus-5.5,opus,medium,T4,3,scrapingbee,True,,1.0,5,0,2,stop,end_turn,Amazon Bedrock,32.0,5,4221,1688,0,2714,1501,0.041832,1552,2026-12-16T17:40:27.352+00:00,opus-medium

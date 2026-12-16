@@ -1,0 +1,21 @@
+core runs: 36  (all labels: Counter({'core': 36, 'ablation': 8, 'ergo-effort': 6, 'opus-medium': 3, 'pilot': 2}))
+
+== ergo: 17/18 succeeded | total $0.2743 | cost per success $0.0161 | median run $0.0113
+   failures: Counter({'wrong data': 1})
+   tokens: prompt 157782 completion 24193 reasoning 8919 cached 18052 | llm $ 0.2441 | credits 154
+   T1: 3/3 | share 1.0 | tools 1 | wall 10.1s (model 8.7, sb 1.6) | credits 1 | llm $0.0203 | cost/success $0.0159 | fails []
+   T2: 3/3 | share 1.0 | tools 5 | wall 18.4s (model 10.8, sb 7.6) | credits 5 | llm $0.0102 | cost/success $0.0113 | fails []
+   T3: 3/3 | share 1.0 | tools 1 | wall 10.5s (model 7.6, sb 2.9) | credits 5 | llm $0.0047 | cost/success $0.0057 | fails []
+   T4: 3/3 | share 1.0 | tools 10 | wall 34.1s (model 16.8, sb 20.9) | credits 10 | llm $0.0194 | cost/success $0.0295 | fails []
+   T5: 2/3 | share 1.0 | tools 3 | wall 170.9s (model 10.1, sb 160.2) | credits 30 | llm $0.0220 | cost/success $0.0403 | fails ['wrong data']
+   T6: 3/3 | share 1.0 | tools 1 | wall 8.6s (model 7.3, sb 1.5) | credits 1 | llm $0.0018 | cost/success $0.0023 | fails []
+
+== opus: 17/18 succeeded | total $0.9496 | cost per success $0.0559 | median run $0.0365
+   failures: Counter({'wrong data': 1})
+   tokens: prompt 114820 completion 22579 reasoning 44 cached 21594 | llm $ 0.9219 | credits 141
+   T1: 3/3 | share 1.0 | tools 1 | wall 21.8s (model 19.1, sb 1.6) | credits 1 | llm $0.0285 | cost/success $0.0286 | fails []
+   T2: 3/3 | share 1.0 | tools 5 | wall 31.6s (model 23.5, sb 6.8) | credits 5 | llm $0.0816 | cost/success $0.0826 | fails []
+   T3: 3/3 | share 1.0 | tools 1 | wall 11.6s (model 9.2, sb 1.6) | credits 5 | llm $0.0240 | cost/success $0.0250 | fails []
+   T4: 3/3 | share 1.0 | tools 5 | wall 24.5s (model 15.2, sb 9.5) | credits 5 | llm $0.0445 | cost/success $0.0454 | fails []
+   T5: 2/3 | share 1.0 | tools 3 | wall 170.6s (model 16.1, sb 156.6) | credits 30 | llm $0.1255 | cost/success $0.1837 | fails ['wrong data']
+   T6: 3/3 | share 1.0 | tools 1 | wall 7.7s (model 6.4, sb 1.9) | credits 1 | llm $0.0123 | cost/success $0.0125 | fails []

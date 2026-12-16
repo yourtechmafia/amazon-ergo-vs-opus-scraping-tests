@@ -1,0 +1,33 @@
+{
+ "python web scraping tutorial": [
+  "https://realpython.com/python-web-scraping-practical-introduction/",
+  "https://www.geeksforgeeks.org/python/python-web-scraping-tutorial/",
+  "https://guides.lib.utexas.edu/web-scrapping/scraping-with-python",
+  "https://www.reddit.com/r/learnpython/comments/qzr8ir/how_to_start_web_scraping_with_python/",
+  "https://hbs-rcs.github.io/hbsgrid-docs/tutorials/PythonWebScrape/",
+  "https://www.scrapingbee.com/blog/web-scraping-101-with-python/",
+  "https://www.reddit.com/r/Python/comments/12cgplg/stepbystep_tutorial_on_web_scraping_with_python/",
+  "https://www.tutorialspoint.com/python_web_scraping/index.htm"
+ ],
+ "how to parse html in python": [
+  "https://docs.python.org/3/library/html.parser.html",
+  "https://stackoverflow.com/questions/11709079/parsing-html-using-python",
+  "https://www.reddit.com/r/learnpython/comments/mjuiua/python_html_parsing_options/",
+  "https://www.geeksforgeeks.org/python/how-to-parse-local-html-file-in-python/",
+  "https://developer.vonage.com/en/blog/build-a-python-html-parser-for-web-scraping-with-beautiful-soup",
+  "https://shallowsky.com/blog/programming/parsing-html-python.html",
+  "https://github.com/luminati-io/best-python-html-parsers",
+  "https://www.scrapingbee.com/blog/python-html-parsers/"
+ ],
+ "what is a headless browser": [
+  "https://browserbase.com/blog/what-is-a-headless-browser/",
+  "https://en.wikipedia.org/wiki/Headless_browser",
+  "https://www.reddit.com/r/webscraping/comments/tqyx7s/why_use_a_headless_browser_instead_of_parsing_and/",
+  "https://oxylabs.io/blog/what-is-headless-browser",
+  "https://www.firecrawl.dev/glossary/web-extraction-apis/what-is-headless-browser",
+  "https://www.browserless.io/blog/headless-browser-vs-real-browser",
+  "https://digiday.com/media/wtf-is-headless-browsing-and-how-are-ai-agents-fueling-it/",
+  "https://github.com/dhamaniasad/HeadlessBrowsers",
+  "https://www.youtube.com/watch?v=QlGXHgVoL4A"
+ ]
+}

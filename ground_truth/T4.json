@@ -1,0 +1,42 @@
+[
+ {
+  "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+  "title": "A Light in the Attic",
+  "price": "£51.77",
+  "availability": "In stock (22 available)",
+  "upc": "a897fe39b1053632",
+  "rating": 3
+ },
+ {
+  "url": "https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html",
+  "title": "Sapiens: A Brief History of Humankind",
+  "price": "£54.23",
+  "availability": "In stock (20 available)",
+  "upc": "4165285e1663650f",
+  "rating": 5
+ },
+ {
+  "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+  "title": "The Black Maria",
+  "price": "£52.15",
+  "availability": "In stock (19 available)",
+  "upc": "1dfe412b8ac00530",
+  "rating": 1
+ },
+ {
+  "url": "https://books.toscrape.com/catalogue/rip-it-up-and-start-again_986/index.html",
+  "title": "Rip it Up and Start Again",
+  "price": "£35.02",
+  "availability": "In stock (19 available)",
+  "upc": "a34ba96d4081e6a4",
+  "rating": 5
+ },
+ {
+  "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+  "title": "It's Only the Himalayas",
+  "price": "£45.17",
+  "availability": "In stock (19 available)",
+  "upc": "a22124811bfa8350",
+  "rating": 2
+ }
+]

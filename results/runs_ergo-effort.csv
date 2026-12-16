@@ -1,0 +1,7 @@
+model,model_key,effort,task,run,toolset,success,failure_class,share_correct,tool_calls,tool_errors,turns,final_finish_reason,final_native_finish_reason,providers,wall_seconds,credits,prompt_tokens,completion_tokens,reasoning_tokens,cached_tokens,cache_write_tokens,llm_cost_usd,answer_chars,finished_at,label
+amazon/ergo-1.0,ergo,low,T4,1,scrapingbee,True,,1.0,10,0,3,stop,completed,Amazon Bedrock,29.6,10,16433,2014,883,7473,8189,0.017273,1303,2026-12-16T17:40:57.192+00:00,ergo-effort
+amazon/ergo-1.0,ergo,low,T4,2,scrapingbee,True,,1.0,10,0,3,stop,completed,Amazon Bedrock,27.1,10,39951,1983,887,7632,31548,0.046384,1354,2026-12-16T17:41:24.277+00:00,ergo-effort
+amazon/ergo-1.0,ergo,medium,T4,1,scrapingbee,True,,1.0,11,0,4,stop,completed,Amazon Bedrock,77.1,20,72810,1661,523,38464,33571,0.048876,1303,2026-12-16T17:42:41.641+00:00,ergo-effort
+amazon/ergo-1.0,ergo,medium,T4,2,scrapingbee,True,,1.0,10,0,3,stop,completed,Amazon Bedrock,34.7,10,39632,1865,834,7377,31484,0.045942,1303,2026-12-16T17:43:16.375+00:00,ergo-effort
+amazon/ergo-1.0,ergo,max,T4,1,scrapingbee,True,,1.0,10,0,3,stop,completed,Amazon Bedrock,31.2,10,39414,1486,455,7360,31283,0.044554,1303,2026-12-16T17:43:47.814+00:00,ergo-effort
+amazon/ergo-1.0,ergo,max,T4,2,scrapingbee,True,,1.0,10,0,3,stop,completed,Amazon Bedrock,25.0,10,16159,1663,532,7379,8009,0.015993,1303,2026-12-16T17:44:12.809+00:00,ergo-effort
